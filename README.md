@@ -62,3 +62,4 @@ Pick one engine and one modulation source and build ten patches with nothing els
 Kv331 Synthmaster 3 is a product of KV331 Audio. This page is an independent write up based on practitioner experience and is not affiliated with or endorsed by the vendor. Feature set and behaviour depend on the Windows version and DAW in use.
 
 <!-- m:8a94251d96 -->
+
